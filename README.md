@@ -39,6 +39,8 @@ src/lib/schema.ts         JSON-LD structured data (Organization, Product, FAQ, B
 src/content/journal.ts    journal articles
 src/app/api/orders        order endpoint
 src/components/cart       cart store (localStorage), drawer, provider
+integrations/google-sheets  order receiver for Google Sheets (see SETUP.md there)
+brand/                    original brand kit images and the design-direction options page (not served by the site)
 ```
 
 To add a journal article, add an entry to `src/content/journal.ts`; it appears in the journal, sitemap and structured data automatically.
