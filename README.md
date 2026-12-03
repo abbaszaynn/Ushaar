@@ -26,7 +26,8 @@ to a Google Sheet the shop owner controls.
   and sends it to a signed webhook.
 - **Orders in Google Sheets**: an Apps Script receiver ([setup guide](integrations/google-sheets/SETUP.md)) adds each
   order as a row with a status dropdown, a one-click WhatsApp link to the customer and an optional email alert.
-- **Journal**: articles on the region and the produce, added from a single content file.
+- **Journal**: short articles (what *ushar* means, keeping dry fruits fresh, how much to eat a day), added from a
+  single content file.
 - **SEO**: per-page metadata, JSON-LD (Organization, Product, FAQ, Breadcrumb, Article), `sitemap.xml`, `robots.txt`,
   Open Graph image and a web app manifest.
 - **Content pages**: about, FAQ, contact, shipping and returns, privacy, terms.
